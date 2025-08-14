@@ -1,5 +1,7 @@
 # Excel Cell Writer CLI
 
+To download the EXE, download the Release -->
+
 A lightweight C# .NET command-line application to update specific Excel cells based on a JSON input file, using the **OpenXML SDK**.
 
 Supports automatic recalculation of formulas on file open, and respects existing cell formatting (e.g., currency, date, etc.).
